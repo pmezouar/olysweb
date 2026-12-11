@@ -1,0 +1,54 @@
+header {
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 50px;
+  box-shadow: 0 0 10px var(--black);
+  position: relative;
+  z-index: 1;
+
+  @media screen and (max-width: 1050px) {
+    padding: 20px;
+  }
+
+  .logo {
+    width: 200px;
+  }
+
+  button.btn {
+    display: none;
+
+    @media screen and (max-width: 1050px) {
+      display: inline-flex;
+    }
+
+    img {
+      width: 25px;
+    }
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    @media screen and (max-width: 1050px) {
+      display: none;
+      position: absolute;
+      flex-direction: column;
+      align-items: end;
+      top: 130px;
+      right: 20px;
+      background: var(--primary);
+      padding: 50px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px var(--black-shadow);
+    }
+
+    a {
+      color: var(--white);
+    }
+  }
+}

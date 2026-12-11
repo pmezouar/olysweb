@@ -1,0 +1,238 @@
+main {
+  section {
+    padding: 100px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+
+  #hero {
+    background: url(../images/bg-hero.png) center/cover;
+    min-height: 600px;
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+      text-align: center;
+
+      div {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        @media screen and (max-width: 600px) {
+          flex-direction: column;
+        }
+      }
+    }
+  }
+
+  #services {
+    text-align: center;
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 50px;
+
+      @media screen and (max-width: 1286px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @media screen and (max-width: 725px) {
+        grid-template-columns: 1fr;
+      }
+
+      .item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* justify-content: space-between; */
+        gap: 20px;
+        border: 2px solid var(--primary);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 5px var(--black-shadow);
+
+        img {
+          width: 45px;
+          padding: 10px;
+        }
+      }
+    }
+  }
+
+  #realisations {
+    background: var(--secondary);
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      align-items: start;
+      justify-content: center;
+      gap: 50px;
+
+      @media screen and (max-width: 1015px) {
+        grid-template-columns: 1fr;
+      }
+
+      .item {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+
+        img {
+          width: 100%;
+          border-radius: 10px;
+          box-shadow: 0 0 5px var(--black-shadow);
+        }
+      }
+    }
+
+    button {
+      padding: 10px;
+      img {
+        filter: invert(1);
+      }
+    }
+  }
+
+  #a-propos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 50px;
+
+      ul {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        @media screen and (max-width: 1015px) {
+          grid-template-columns: 1fr;
+          width: 100%;
+        }
+
+        li {
+          display: flex;
+          justify-content: start;
+          align-items: center;
+          text-align: left;
+          gap: 20px;
+          border: 2px solid var(--primary);
+          border-radius: 10px;
+          padding: 50px;
+
+          img {
+            width: 30px;
+          }
+        }
+      }
+    }
+  }
+
+  #contact {
+    background: var(--secondary);
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 50px;
+
+      @media screen and (max-width: 1015px) {
+        grid-template-columns: 1fr;
+      }
+
+      #contact-infos {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        .item {
+          display: flex;
+          flex-direction: column;
+          /* justify-content: center; */
+          align-items: center;
+          padding: 20px;
+          gap: 20px;
+          border: 2px solid var(--primary);
+          border-radius: 10px;
+          box-shadow: 0 0 5px var(--black-shadow);
+          background: var(--white);
+          img {
+            width: 25px;
+          }
+        }
+      }
+
+      #contact-form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+
+        form {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 10px;
+          width: 100%;
+
+          input,
+          textarea {
+            width: 100%;
+            padding: 5px 10px;
+            border: 1px solid var(--border-form);
+            outline-color: var(--primary);
+            resize: none;
+
+            @media screen and (max-width: 1015px) {
+              text-align: center;
+            }
+          }
+
+          input {
+            border-radius: 50px;
+          }
+
+          textarea {
+            border-radius: 10px;
+          }
+
+          div {
+            display: grid;
+            align-items: start;
+            justify-content: start;
+            grid-template-columns: 1fr 7fr;
+            gap: 10px;
+          }
+
+          button {
+            margin-top: 20px;
+          }
+        }
+      }
+    }
+  }
+}

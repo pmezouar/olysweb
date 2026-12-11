@@ -1,0 +1,108 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat.ttf);
+}
+
+@font-face {
+  font-family: "High Cruiser";
+  src: url(../fonts/HighCruiser.otf);
+}
+
+:root {
+  /* Colors */
+  --black: black;
+  --black-shadow: rgba(0, 0, 0, 0.4);
+  --border-form: #242424;
+  --primary: #77021a;
+  --secondary: #e7e8ea;
+  --white: white;
+
+  --text: black;
+  --text-h: black;
+
+  /* Fonts */
+  --body:
+    "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --headings:
+    "High Cruiser", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--body);
+  color: var(--text);
+  font-weight: normal;
+  cursor: default;
+  transition: all 0.2s ease;
+  scroll-behavior: smooth;
+  user-select: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--headings);
+  color: var(--text-h);
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+h1,
+h2 {
+  font-size: 14px;
+  font-family: var(--body);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 14px;
+}
+
+h4 {
+  font-size: 13px;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+
+  * {
+    cursor: pointer;
+  }
+}
+
+p {
+  line-height: 25px;
+}
+
+.hidden {
+  display: none;
+}
+
+.intro {
+  font-family: var(--headings);
+  color: var(--text-h);
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-top: -30px;
+  text-align: center;
+
+  * {
+    font-family: var(--headings);
+    color: var(--primary);
+    text-transform: uppercase;
+    font-weight: normal;
+  }
+}
+
+.border {
+  border: 1px solid var(--primary);
+  width: 100px;
+}
